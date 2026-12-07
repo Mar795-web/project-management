@@ -1,8 +1,8 @@
 # Отчёт. От требований к плану работ
 
-Репозиторий:
+Репозиторий: https://github.com/Mar795-web/project-management
 
-Проект: 
+Проект: https://b24-gmbrty.bitrix24.ru/workgroups/?c_element=left_menu&c_section=all_groups
 
 А1: https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/5/
 
