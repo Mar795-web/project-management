@@ -4,15 +4,15 @@
 Скриншоты загрузите в `screenshots/` с указанными ниже именами.
 Ссылки на снимки уже готовы — не удаляйте их.
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Репозиторий: [[]]
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ_БИТРИКС24]]
+Проект: [[https://b24-gmbrty.bitrix24.ru/workgroups/?c_element=left_menu&c_section=tasks]]
 
-Задача 1: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРАВИЛАХ]]
+Задача 1: [[https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/1/]]
 
-Задача 2: [[ССЫЛКА_НА_ЗАДАЧУ_О_КАРТОЧКЕ]]
+Задача 2: [[https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/5/]]
 
-Задача 3: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРОВЕРКАХ]]
+Задача 3: [[https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/3/]]
 
 ## Скриншоты
 
