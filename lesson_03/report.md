@@ -1,12 +1,11 @@
 # Отчёт. Уточняем требования
 
-Замените `[[...]]` своими ссылками. Снимки загрузите в `screenshots/`.
 
-Репозиторий: [[ССЫЛКА_НА_СВОЙ_РЕПОЗИТОРИЙ]]
+Репозиторий: [[https://github.com/Mar795-web/project-management]]
 
-Проект: [[ССЫЛКА_НА_СВОЙ_ПРОЕКТ]]
+Проект: [[https://b24-gmbrty.bitrix24.ru/workgroups/?c_element=left_menu&c_section=all_groups]]
 
-Задача: [[ССЫЛКА_НА_ЗАДАЧУ_О_ПРОВЕРКАХ]]
+Задача: [[https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/5/]]
 
 ## Скриншоты
 
