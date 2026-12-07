@@ -1,11 +1,11 @@
 # Отчёт. Уточняем требования
 
 
-Репозиторий: [[https://github.com/Mar795-web/project-management]]
+Репозиторий: https://github.com/Mar795-web/project-management
 
-Проект: [[https://b24-gmbrty.bitrix24.ru/workgroups/?c_element=left_menu&c_section=all_groups]]
+Проект: https://b24-gmbrty.bitrix24.ru/workgroups/?c_element=left_menu&c_section=all_groups
 
-Задача: [[https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/5/]]
+Задача: https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/5/
 
 ## Скриншоты
 
