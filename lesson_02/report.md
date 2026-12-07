@@ -6,7 +6,7 @@
 
 Задача 1: https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/1/
 
-Задача 2:[https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/5/
+Задача 2: https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/5/
 
 Задача 3: https://b24-gmbrty.bitrix24.ru/company/personal/user/1/tasks/task/view/3/
 
